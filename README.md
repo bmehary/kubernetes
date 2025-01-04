@@ -2,28 +2,22 @@
 
 This README would normally document whatever steps are necessary to get your application up and running.
 
-### What is this repository for? ###
+### Folder: bare ###
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+For bare metal kubernetes learning
 
-### How do I get set up? ###
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+### Folder: helm ###
 
-### Contribution guidelines ###
+For learning helm templating
 
-* Writing tests
-* Code review
-* Other guidelines
+Tutorials
+- https://www.baeldung.com/ops/kubernetes-helm
+- https://middleware.io/blog/helm-chart-tutorial/
 
-### Who do I talk to? ###
+### Future ###
 
-* Repo owner or admin
-* Other community or team contact
+- Add Monitoring
+    * Add [Prometheus](https://prometheus.io/)
+    - Add [Grafana](https://grafana.com/)
+
